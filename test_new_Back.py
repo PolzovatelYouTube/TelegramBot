@@ -21,8 +21,8 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Конфигурация
-BOT_TOKEN = "7093369692:AAEXFST8JP-fbDm6VoHEEqyVCkYyrCzgZSw"
-LLM_API_URL = "https://51.250.28.28:10000/gpb_gpt_hack_2025/v1/chat/completions"
+BOT_TOKEN = "."
+LLM_API_URL = "./gpb_gpt_hack_2025/v1/chat/completions"
 LLM_MODEL = "leon-se/gemma-3-27b-it-FP8-Dynamic"
 
 # Инициализация
